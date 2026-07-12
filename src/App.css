@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+@theme {
+  --shadow-card: 0 0 0 1px var(--clr-card-100), 0 0 10px 2px var(--clr-card-20);
+  --animate-fade-in: fade-in linear forwards;
+  --animate-fade-out: fade-out linear forwards;
+  --animate-parallax: parallax linear;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  color-scheme: light;
+
+  /* font */
+  --ft-titilium: "Titillium Web", sans-serif;
+  --ft-league: "League Spartan", sans-serif;
+
+  /* letter spcaing */
+  --ls-20: 20%;
+  --ls-40: 40%;
+  --ls-60: 60%;
+  --ls-80: 80%;
+  --ls-100: 100%;
+
+  /* line height */
+  --lh-1: 1rem;
+  --lh-1p8: 1.8rem;
+  --lh-2: 2rem;
+  --lh-3: 3rem;
+  --lh-4: 4rem;
+  --lh-5: 5rem;
+
+  /* colors */
+  --clr-bg-20: hsla(30, 27%, 91%, 20%);
+  --clr-bg-40: hsla(30, 27%, 91%, 40%);
+  --clr-bg-60: hsla(30, 27%, 91%, 60%);
+  --clr-bg-80: hsla(30, 27%, 91%, 80%);
+  --clr-bg-100: hsla(30, 27%, 91%, 100%);
+
+  --clr-text-20: hsla(0, 0%, 0%, 20%);
+  --clr-text-40: hsla(0, 0%, 0%, 40%);
+  --clr-text-60: hsla(0, 0%, 0%, 60%);
+  --clr-text-80: hsla(0, 0%, 0%, 80%);
+  --clr-text-100: hsla(0, 0%, 0%, 100%);
+
+  --clr-card-20: hsla(27, 19%, 82%, 20%);
+  --clr-card-40: hsla(27, 19%, 82%, 40%);
+  --clr-card-60: hsla(27, 19%, 82%, 60%);
+  --clr-card-80: hsla(27, 19%, 82%, 80%);
+  --clr-card-100: hsla(27, 19%, 82%, 100%);
+
+  --clr-toggle-20: hsla(233, 11%, 84%, 20%);
+  --clr-toggle-40: hsla(233, 11%, 84%, 40%);
+  --clr-toggle-60: hsla(233, 11%, 84%, 60%);
+  --clr-toggle-80: hsla(233, 11%, 84%, 80%);
+  --clr-toggle-100: hsla(233, 11%, 84%, 100%);
+
+  --clr-hero-20: hsla(235, 32%, 92%, 100%);
+  --clr-hero-40: hsla(235, 32%, 92%, 100%);
+  --clr-hero-60: hsla(235, 32%, 92%, 100%);
+  --clr-hero-80: hsla(235, 32%, 92%, 100%);
+  --clr-hero-100: hsla(235, 32%, 92%, 100%);
+
+  --theme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--ft-titilium);
+}
+
+::view-transition-group(root) {
+  animation-duration: 2s;
+}
+
+::view-transition-new(root) {
+  animation: circle-in 3s;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+  }
+}
+
+@container style(--theme: dark) {
+  .dark {
+    --clr-bg-20: hsla(0, 0%, 12%, 20%);
+    --clr-bg-40: hsla(0, 0%, 12%, 40%);
+    --clr-bg-60: hsla(0, 0%, 12%, 60%);
+    --clr-bg-80: hsla(0, 0%, 12%, 80%);
+    --clr-bg-100: hsla(0, 0%, 12%, 100%);
+
+    --clr-text-20: hsla(100, 100%, 100%, 20%);
+    --clr-text-40: hsla(100, 100%, 100%, 40%);
+    --clr-text-60: hsla(100, 100%, 100%, 60%);
+    --clr-text-80: hsla(100, 100%, 100%, 80%);
+    --clr-text-100: hsla(100, 100%, 100%, 100%);
+
+    --clr-card-20: hsla(240, 3%, 18%, 20%);
+    --clr-card-40: hsla(240, 3%, 18%, 40%);
+    --clr-card-60: hsla(240, 3%, 18%, 60%);
+    --clr-card-80: hsla(240, 3%, 18%, 80%);
+    --clr-card-100: hsla(240, 3%, 18%, 100%);
+
+    --clr-toggle-20: hsla(235, 19%, 35%, 20%);
+    --clr-toggle-40: hsla(235, 19%, 35%, 40%);
+    --clr-toggle-60: hsla(235, 19%, 35%, 60%);
+    --clr-toggle-80: hsla(235, 19%, 35%, 80%);
+    --clr-toggle-100: hsla(235, 19%, 35%, 100%);
+
+    --clr-hero-20: hsla(240, 1%, 15%, 20%);
+    --clr-hero-40: hsla(240, 1%, 15%, 40%);
+    --clr-hero-60: hsla(240, 1%, 15%, 60%);
+    --clr-hero-80: hsla(240, 1%, 15%, 80%);
+    --clr-hero-100: hsla(240, 1%, 15%, 100%);
+  }
+}
+
+@keyframes circle-in {
+  from {
+    clip-path: circle(0% at 100% 0%);
+  }
+  to {
+    clip-path: circle(150% at 100% 0%);
+  }
+}
+
+@keyframes fade-in {
+  to {
+    scale: 1;
+    opacity: 1;
+  }
+}
+
+@keyframes fade-out {
+  50% {
+    opacity: 1;
+    translate: 0 0;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    translate: 0 25px;
+  }
+}
+
+@keyframes parallax {
+  to {
+    translate: 0 700px;
+    scale: 2;
+  }
+}
