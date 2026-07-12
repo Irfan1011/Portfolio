@@ -18,7 +18,7 @@ function Main() {
           }}
         >
           <img
-            src="https://drive.google.com/file/d/1WURBTxhNKUXRQcpF3ioZpjhxKjTgk1xh/view?usp=drive_link"
+            src="https://drive.google.com/file/d/1WURBTxhNKUXRQcpF3ioZpjhxKjTgk1xh/view"
             alt=""
             className="min-h-80 object-cover object-top brightness-90"
           />
