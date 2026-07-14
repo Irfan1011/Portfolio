@@ -10,26 +10,29 @@ import "./App.css";
 
 function App() {
   const [theme, setTheme] = useState<"light" | "dark">("light");
-  const [isLoading, setIsLoading] = useState(true);
+  const [loadingProgress, setLoadingProgress] = useState(0);
 
   useEffect(() => {
     //Set system theme
     const mediaQuery = "(prefers-color-scheme: dark)";
     setTheme(() => (window.matchMedia(mediaQuery).matches ? "dark" : "light"));
-
-    //Add Loading Screen
-    const loading = async function () {
-      await new Promise((resolve) => setTimeout(resolve, 2000));
-      setIsLoading(false);
-    };
-
-    loading();
   }, []);
+
+  useEffect(() => {
+    //Add Loading Screen
+    if (loadingProgress >= 100) return;
+
+    const timer = setTimeout(() => {
+      setLoadingProgress((prev) => (prev += 5));
+    }, 100);
+
+    return () => clearTimeout(timer);
+  }, [loadingProgress]);
 
   return (
     <main className={`relative overflow-clip ${theme}`}>
-      {isLoading ? (
-        <Loading />
+      {loadingProgress < 100 ? (
+        <Loading progress={loadingProgress} />
       ) : (
         <>
           <div className="absolute top-5 right-5 z-1">

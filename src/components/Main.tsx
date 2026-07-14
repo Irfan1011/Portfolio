@@ -20,7 +20,7 @@ function Main() {
           <img
             src="/Portfolio/images/Profile.png"
             alt=""
-            className="min-h-80 max-h-115 min-w-100 object-cover object-bottom brightness-90"
+            className="min-h-80 max-h-115 md:min-w-100 object-cover object-bottom self-center brightness-90"
           />
           <ul className="flex flex-col gap-2 px-8 uppercase text-xl tracking-[15%]">
             {PORTFOLIO_LISTS.map((p) => (
