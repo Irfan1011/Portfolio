@@ -18,9 +18,9 @@ function Main() {
           }}
         >
           <img
-            src="https://drive.google.com/file/d/1WURBTxhNKUXRQcpF3ioZpjhxKjTgk1xh/view"
+            src="/Portfolio/images/Profile.png"
             alt=""
-            className="min-h-80 object-cover object-top brightness-90"
+            className="min-h-80 max-h-115 min-w-100 object-cover object-bottom brightness-90"
           />
           <ul className="flex flex-col gap-2 px-8 uppercase text-xl tracking-[15%]">
             {PORTFOLIO_LISTS.map((p) => (
@@ -33,8 +33,9 @@ function Main() {
           </ul>
           <span className="flex px-8 pb-8 items-center">
             <a
-              href="https://drive.com/"
+              href="https://drive.google.com/file/d/1mthRUPYS23sImVevH8RT78f0H1Nb_XYp/view?usp=sharing"
               className="hover:text-(--clr-text-100) border rounded-sm px-2 text-sm capitalize"
+              target="_blank"
             >
               Resume
             </a>

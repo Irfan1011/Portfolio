@@ -49,7 +49,7 @@ const PORTFOLIO_LISTS: PORTFOLIO_LISTSPROPS = [
     data: [
       {
         project: "Foodies - Fullstack Developer",
-        date: "April 2026 - June 2026",
+        date: "Mei 2026 - June 2026",
         tech: ["NextJs", "TypeScript", "Prisma"],
         desc: [
           "Built fully responsive recipe sharing web app use NextJs and Typescript",
