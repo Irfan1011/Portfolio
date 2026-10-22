@@ -48,15 +48,18 @@ const PORTFOLIO_LISTS: PORTFOLIO_LISTSPROPS = [
     title: "Experience",
     data: [
       {
-        project: "Foodies - Fullstack Developer",
-        date: "Mei 2026 - June 2026",
-        tech: ["NextJs", "TypeScript", "Prisma"],
+        project: "Social Media - Fullstack Developer",
+        date: "July 2026 - October 2026",
+        tech: ["NextJs", "TypeScript", "Prisma", "MongoDB", "Cloudinary", "Socket.io", "Zod", "Better Auth", "Resend", "Redux Toolkit", "ShadCN", "Tailwind"],
         desc: [
-          "Built fully responsive recipe sharing web app use NextJs and Typescript",
-          "Developed reusable components including shared layout, navigation bar, and UI components",
-          "Implemented create and read recipes feature with SQLLite and Prisma ORM",
-          "Implemented image upload functionality with FileReader Web API for recipe creation",
-          "Implemented form validation with Zod for handling recipe creation",
+          "Built fully responsive social media web app use NextJs and Typescript",
+          "Implemented parallel route and intercepting route to handle load multiple component",
+          "Integrated with Cloudinary as cloud storage - Content Delivery Network (CDN) to handle image and video upload",
+          "Implemented infinite scroll with interception observer",
+          "Implemented real time chat feature with web socket (Socket.io)",
+          "Integrated with MongoDB and Prisma ORM as database",
+          "Implemented validation with Zod and Regular Expression (RegEx) to handle user validation",
+          "Integrated with Better Auth and Resend to handle user authentication and email"
         ],
       },
       {
