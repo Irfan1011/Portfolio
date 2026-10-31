@@ -33,7 +33,7 @@ function Main() {
           </ul>
           <span className="flex px-8 pb-8 items-center">
             <a
-              href="https://drive.google.com/file/d/1mthRUPYS23sImVevH8RT78f0H1Nb_XYp/view?usp=sharing"
+              href="https://drive.google.com/file/d/1nX8mTHFBuP2PQ1MGb34lqcfemYvBQKwc/view?usp=drivesdk"
               className="hover:text-(--clr-text-100) border rounded-sm px-2 text-sm capitalize"
               target="_blank"
             >
