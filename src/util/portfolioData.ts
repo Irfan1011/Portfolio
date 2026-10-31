@@ -50,7 +50,7 @@ const PORTFOLIO_LISTS: PORTFOLIO_LISTSPROPS = [
       {
         project: "Social Media - Fullstack Developer",
         date: "July 2026 - October 2026",
-        tech: ["NextJs", "TypeScript", "Prisma", "MongoDB", "Cloudinary", "Socket.io", "Zod", "Better Auth", "Resend", "Redux Toolkit", "ShadCN", "Tailwind"],
+        tech: ["NextJs", "TypeScript", "Prisma", "MongoDB", "Cloudinary", "Socket.io", "Zod", "Better Auth", "Resend", "ShadCN", "Tailwind"],
         desc: [
           "Built fully responsive social media web app use NextJs and Typescript",
           "Implemented parallel route and intercepting route to handle load multiple component",
@@ -113,10 +113,10 @@ const PORTFOLIO_LISTS: PORTFOLIO_LISTSPROPS = [
     title: "Project",
     data: [
       {
-        title: "Foodie",
-        link: "https://foodie-taupe-eight-29.vercel.app/",
-        imgPath: "\\Portfolio\\images\\Foodie.png",
-        desc: "Sharing recipe web application built with NextJs, Typescript, and Prisma ORM. Featurers recipe creation, image upload, and responsive layout.",
+        title: "Social Media",
+        link: "https://social-media-seven-fawn.vercel.app/",
+        imgPath: "\\Portfolio\\images\\Social Media.png",
+        desc: "Social media web application build with NextJs and Typescript. Features share feed and story, infinite scroll, and real time chat",
       },
       {
         title: "Chatbot AI",
